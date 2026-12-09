@@ -1,0 +1,4 @@
+# app-ads.txt for fantastico.games
+# Lists the ad networks allowed to sell ads in Fantastico Games apps.
+# Paste in the lines AppLovin MAX gives you once the account is live
+# (one line per network: domain, publisher ID, DIRECT or RESELLER, certification ID).

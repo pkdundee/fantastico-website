@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Fantastico Games</title>
+  <meta name="description" content="Get in touch with Fantastico Games: press, partnerships, publishing and player support.">
+  <link rel="canonical" href="https://fantastico.games/contact.html">
+  <meta name="theme-color" content="#0c2242">
+  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Fantastico Games home"><img class="brand-mark" src="assets/img/mark.svg" alt=""><span class="brand-text"><span class="brand-name">Fantastic<em>o</em></span> <span class="brand-games">Games</span></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="page-head" style="padding-bottom:110px">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1 style="font-size:clamp(40px,5vw,64px)">Say hello to <span class="grad">Fantastico.</span></h1>
+        <p class="lead">Tell us what's on your mind: a partnership idea, a press request, a bug you found on the river, or just which landmark you'd like to see next.</p>
+
+        <ul class="contact-list">
+          <li><b>Email us directly</b><a class="mail-link" href="mailto:info@fantastico.games">info@fantastico.games</a></li>
+          <li><b>Press &amp; media</b><span>Screenshots, trailers and interviews for Tumbletail Rapids.</span></li>
+          <li><b>Partnerships &amp; publishing</b><span>Platforms, brands, publishers and ad partners.</span></li>
+          <li><b>Player support</b><span>Stuck on a level or lost a purchase? Tell us your device and we'll help.</span></li>
+        </ul>
+      </div>
+
+      <div class="contact-card">
+        <h2>Send us a message</h2>
+        <p>Fill this in and press Send. Your email app opens with everything ready to go to the right person.</p>
+        <form id="contact-form" action="mailto:info@fantastico.games" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Company / Game <span class="muted" style="font-weight:600">(optional)</span></label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-topic">What's it about? <span class="muted" style="font-weight:600">(This helps us direct and answer quicker)</span></label>
+            <select id="f-topic" name="topic">
+              <option>General enquiry</option>
+              <option>Press &amp; media</option>
+              <option>Partnerships &amp; publishing</option>
+              <option>Player support</option>
+              <option>Privacy &amp; data</option>
+              <option>Jobs</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message <span class="arrow">→</span></button>
+          <p class="form-ok" id="form-ok" role="status">Your email app should now be open with your message. Just press Send there. If nothing opened, email us at info@fantastico.games.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="index.html" aria-label="Fantastico Games home"><img class="brand-mark" src="assets/img/mark.svg" alt=""><span class="brand-text"><span class="brand-name">Fantastic<em>o</em></span> <span class="brand-games">Games</span></span></a>
+        <p>Feel-good mobile games, made by people who play them.</p>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Players</h4>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href='terms.html'>Terms of Use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Say hello</h4>
+        <ul>
+          <li><a href="mailto:info@fantastico.games">info@fantastico.games</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Fantastico Games Ltd. All rights reserved.</span>
+      <span>Made on Planet Earth 🌍</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
